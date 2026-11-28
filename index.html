@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UCAO-UUT | Portail Universitaire - Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fond liquide animé -->
+    <div class="liquid-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Barre de navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">U</span>
+                <span>UCAO-UUT</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Présentation</a></li>
+                <li><a href="filieres.html">Filières</a></li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section Héro -->
+        <section class="hero glass-panel">
+            <span class="pill-tag">Foi • Science • Action</span>
+            <h1>Université Catholique de l'Afrique de l'Ouest — UUT</h1>
+            <p class="subtitle">
+                Unité Universitaire au Togo (Lomé). Un pôle d'excellence académique, technologique et humain au service du développement de l'Afrique de l'Ouest.
+            </p>
+            <div class="btn-group">
+                <a href="filieres.html" class="btn btn-primary">
+                    <span>Découvrir nos filières</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="admissions.html" class="btn btn-glass">Procédure d'inscription</a>
+            </div>
+        </section>
+
+        <!-- Chiffres & Valeurs -->
+        <section class="grid-3">
+            <article class="card glass-panel">
+                <div class="icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                </div>
+                <h3>Système LMD Reconnu</h3>
+                <p>Des diplômes (Licence et Master) conformes aux normes du CAMES et des standards internationaux pour une employabilité immédiate.</p>
+            </article>
+
+            <article class="card glass-panel">
+                <div class="icon-box">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <h3>Innovation & Technologie</h3>
+                <p>Des laboratoires équipés en informatique, télécommunications et génie civil pour allier théorie rigoureuse et pratique professionnelle.</p>
+            </article>
+
+            <article class="card glass-panel">
+                <div class="icon-box">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </div>
+                <h3>Réseau Sous-Régional</h3>
+                <p>Membre d'un réseau présent dans 7 pays d'Afrique de l'Ouest (Togo, Bénin, Burkina Faso, Côte d'Ivoire, Guinée, Mali, Sénégal).</p>
+            </article>
+        </section>
+
+        <!-- Historique & Campus -->
+        <section class="card glass-panel">
+            <h2>À propos du Campus de Lomé (Sanguéra / Zanguéra)</h2>
+            <p style="margin-bottom: 14px;">
+                Créée par la Conférence Épiscopale Régionale de l'Afrique de l'Ouest (CERAO), l'<strong>UCAO-UUT</strong> accueille les étudiants sans distinction de religion ou de nationalité dans un cadre propice aux études et à l'épanouissement intellectuel.
+            </p>
+            <p>
+                L'établissement s'articule autour de plusieurs facultés et instituts supérieurs couvrant les sciences juridiques, économiques, technologiques et de la communication, avec un accompagnement personnalisé de chaque étudiant.
+            </p>
+        </section>
+    </main>
+
+    <footer class="glass-panel">
+        <p>© 2026 Portail Étudiant UCAO-UUT — Lomé, Togo. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

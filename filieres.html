@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UCAO-UUT | Filières et Facultés</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="liquid-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">U</span>
+                <span>UCAO-UUT</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Présentation</a></li>
+                <li><a href="filieres.html" class="active">Filières</a></li>
+                <li><a href="actualites.html">Actualités</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero glass-panel" style="padding: 40px;">
+            <span class="pill-tag">Offre de Formation LMD</span>
+            <h1>Nos Facultés et Instituts</h1>
+            <p class="subtitle">Filtrez par domaine d'études pour explorer les parcours disponibles en Licence et Master à l'UCAO-UUT.</p>
+        </section>
+
+        <!-- Barre de filtres dynamiques -->
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">Toutes les filières</button>
+            <button class="filter-btn" data-filter="tech">Sciences & Technologies</button>
+            <button class="filter-btn" data-filter="eco">Économie & Gestion</button>
+            <button class="filter-btn" data-filter="droit">Droit & Sciences Politiques</button>
+            <button class="filter-btn" data-filter="com">Communication</button>
+        </div>
+
+        <section class="grid-3">
+            <!-- Informatique -->
+            <article class="card glass-panel program-card" data-category="tech">
+                <div class="icon-box">
+                    <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </div>
+                <span class="degree-tag">Licence & Master • ISEI</span>
+                <h3>Génie Logiciel & Réseaux</h3>
+                <p>Développement web et mobile, administration systèmes, cybersécurité, intelligence artificielle et bases de données.</p>
+            </article>
+
+            <!-- Génie Civil / Électrique -->
+            <article class="card glass-panel program-card" data-category="tech">
+                <div class="icon-box">
+                    <svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                </div>
+                <span class="degree-tag">Licence Pro • ISEI</span>
+                <h3>Génie Électrique & Télécoms</h3>
+                <p>Énergies renouvelables, automatisme industriel, réseaux télécoms et maintenance des systèmes électroniques.</p>
+            </article>
+
+            <!-- Économie et Gestion -->
+            <article class="card glass-panel program-card" data-category="eco">
+                <div class="icon-box">
+                    <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </div>
+                <span class="degree-tag">Licence & Master • FASEG</span>
+                <h3>Comptabilité, Finance & Audit</h3>
+                <p>Gestion financière, contrôle de gestion, fiscalité des entreprises, banque-assurance et analyse économique.</p>
+            </article>
+
+            <!-- Management -->
+            <article class="card glass-panel program-card" data-category="eco">
+                <div class="icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <span class="degree-tag">Licence & Master • FASEG</span>
+                <h3>Management & Marketing</h3>
+                <p>Gestion des ressources humaines, logistique et transport, commerce international et entrepreneuriat.</p>
+            </article>
+
+            <!-- Droit -->
+            <article class="card glass-panel program-card" data-category="droit">
+                <div class="icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 6h6l-3-6z"/><path d="M19 7l-3 6h6l-3-6z"/></svg>
+                </div>
+                <span class="degree-tag">Licence & Master • FDSP</span>
+                <h3>Droit Privé & Droit Public</h3>
+                <p>Droit des affaires (OHADA), droit international, administration publique, carrières judiciaires et diplomatie.</p>
+            </article>
+
+            <!-- Communication -->
+            <article class="card glass-panel program-card" data-category="com">
+                <div class="icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <span class="degree-tag">Licence • ISIC</span>
+                <h3>Information & Communication</h3>
+                <p>Journalisme multimédia, communication des organisations, relations publiques et production audiovisuelle.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="glass-panel">
+        <p>© 2026 Portail Étudiant UCAO-UUT — Lomé, Togo.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UCAO-UUT | Actualités & Informations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="liquid-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">U</span>
+                <span>UCAO-UUT</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Présentation</a></li>
+                <li><a href="filieres.html">Filières</a></li>
+                <li><a href="actualites.html" class="active">Actualités</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero glass-panel" style="padding: 40px;">
+            <span class="pill-tag">Tableau d'Affichage Numérique</span>
+            <h1>Actualités & Dates Clés</h1>
+            <p class="subtitle">Suivez en temps réel les avis de la scolarité, les dates d'examens, les soutenances et les événements du campus.</p>
+        </section>
+
+        <!-- Dates importantes -->
+        <section class="grid-3">
+            <article class="card glass-panel">
+                <span class="news-date">15 Octobre 2026</span>
+                <h3>Rentrée Académique 2026-2027</h3>
+                <p>Reprise officielle des cours pour l'ensemble des parcours Licence (L1, L2, L3) et Master sur le campus de Zanguéra.</p>
+            </article>
+
+            <article class="card glass-panel">
+                <span class="news-date">20 Novembre 2026</span>
+                <h3>Journée d'Intégration & Parrainage</h3>
+                <p>Accueil solennel des nouveaux bacheliers par le Bureau des Étudiants (BDE) et conférence inaugurale à l'auditorium.</p>
+            </article>
+
+            <article class="card glass-panel">
+                <span class="news-date">12 Décembre 2026</span>
+                <h3>Hackathon & Innovation Tech</h3>
+                <p>Compétition inter-filières organisée par le club informatique de l'UCAO-UUT autour des solutions numériques locales.</p>
+            </article>
+        </section>
+
+        <!-- Notes de service -->
+        <section class="card glass-panel">
+            <h2>Notes de Service & Avis aux Étudiants</h2>
+            <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 20px;">
+                <div style="padding: 16px; border-radius: 14px; background: rgba(255,255,255,0.6);">
+                    <strong>[Scolarité] Retrait des cartes d'étudiants :</strong> Les étudiants régulièrement inscrits sont invités à se présenter au service de la scolarité munis de leur quittance.
+                </div>
+                <div style="padding: 16px; border-radius: 14px; background: rgba(255,255,255,0.6);">
+                    <strong>[Bibliothèque] Nouveaux horaires d'ouverture :</strong> La bibliothèque universitaire est ouverte du lundi au vendredi de 07h30 à 19h00 et le samedi de 08h00 à 13h00.
+                </div>
+                <div style="padding: 16px; border-radius: 14px; background: rgba(255,255,255,0.6);">
+                    <strong>[Bourses] Dépôt des dossiers d'aide sociale :</strong> La date limite de dépôt auprès du secrétariat général est fixée au 30 novembre.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-panel">
+        <p>© 2026 Portail Étudiant UCAO-UUT — Lomé, Togo.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
